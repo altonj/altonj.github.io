@@ -149,6 +149,8 @@ ul.plain li span:last-child { font-family: var(--mono); font-size: .72rem; color
 .contact .mail:hover { color: var(--accent); }
 footer { border-top: 1px solid var(--line); padding: 2rem 0; }
 footer .wrap { display: flex; justify-content: space-between; align-items: center; gap: 1rem; flex-wrap: wrap; font-size: .85rem; color: var(--faint); }
+.foot-brand { display: inline-flex; align-items: center; gap: .6rem; }
+.foot-brand .mark { border-radius: 4px; opacity: .85; flex-shrink: 0; }
 footer ul { list-style: none; display: flex; gap: 1.5rem; }
 footer a { text-decoration: none; color: var(--muted); }
 footer a:hover { color: var(--accent); }
