@@ -71,3 +71,8 @@ html:not(.anim) .words { display:grid; gap:3.5rem; max-width:40rem; margin:auto;
 .anim .big p { max-width:34rem; margin-inline:auto; font-size:clamp(1.1rem,1.6vw,1.45rem); font-weight:500; color:#fff4e4; text-shadow:0 1px 10px #2a0808,0 0 3px #2a0808; margin-top:1.1rem; }
 .anim #rays { transform-origin:800px 330px; animation:turn 90s linear infinite; }
 @keyframes turn { to { transform:rotate(360deg); } }
+
+/* playing as the homepage's opening film: the homepage supplies the skip button */
+.embed .skip { display:none; }
+.embed .play { margin-right:clamp(132px,11vw,150px); }
+.leaving { color:var(--text); }

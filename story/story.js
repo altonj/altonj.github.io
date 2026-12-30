@@ -587,5 +587,28 @@ addEventListener('scroll', () => {
   [...nav.children].forEach((el, i) => i === on ? el.setAttribute('aria-current', 'step') : el.removeAttribute('aria-current'));
   nav.style.opacity = t > END + .3 ? 0 : 1; nav.style.pointerEvents = t > END + .3 ? 'none' : '';
 }, { passive: true });
+
+/* ---------- opening the homepage: hand over to the site when the film ends ---------- */
+window.filmProgress = () => Math.min(1, Math.max(0, now() / END));
+if (self !== top) {
+  root.classList.add('embed');
+  const tell = what => parent.postMessage('film:' + what, location.origin);
+  const note = $('.leaving'), card = $('.next');
+  let timer = 0;
+  const stop = () => { clearInterval(timer); timer = 0; note.hidden = true; };
+  new IntersectionObserver(([e]) => { // the closing card is up: 5 seconds, then the site
+    if (e.intersectionRatio < .6) return stop();
+    if (timer) return;
+    let left = 5;
+    const say = () => { note.textContent = `Taking you to the site in ${left}\u2026`; };
+    say(); note.hidden = false;
+    timer = setInterval(() => { if (--left > 0) return say(); stop(); tell('done'); }, 1000);
+  }, { threshold: [0, .6, 1] }).observe(card);
+  $('.go a[href="#film"]').addEventListener('click', stop);
+  $('.wordmark').addEventListener('click', e => { e.preventDefault(); tell('skip'); });
+  $('.go .again').addEventListener('click', e => { e.preventDefault(); stop(); tell('now'); });
+  addEventListener('keydown', e => { if (e.key === 'Escape') tell('skip'); });
+  tell('ready');
+}
 }
 }
