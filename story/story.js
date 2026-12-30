@@ -589,10 +589,10 @@ if (self !== top) {
   const note = $('.leaving'), card = $('.next');
   let timer = 0;
   const stop = () => { clearInterval(timer); timer = 0; note.hidden = true; };
-  new IntersectionObserver(([e]) => { // the closing card is up: 2 seconds, then the site
+  new IntersectionObserver(([e]) => { // the closing card is up: 4 seconds, then the site
     if (e.intersectionRatio < .6) return stop();
     if (timer) return;
-    let left = 2;
+    let left = 4;
     const say = () => { note.textContent = `Taking you to the site in ${left}\u2026`; };
     say(); note.hidden = false;
     timer = setInterval(() => { if (--left > 0) return say(); stop(); tell('done'); }, 1000);
