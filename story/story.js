@@ -44,7 +44,7 @@ $('#cypress').innerHTML = Array.from({ length: 64 }, (_, i) => { // bald cypress
   $('#skyline').innerHTML = `<path d="${s}" fill="#0d080b"/><path d="${w}" fill="#d99a78" opacity=".5"/><path d="M778 164l18-52M822 164l-18-52M783 150h34M788 134h24" stroke="#c4553f" stroke-width="2" opacity=".7"/>`;
 }
 // everything the timeline animates that isn't an SVG or HTML element
-const S = { rain: 0, water: 940, lamp: 0, traffic: 0, miles: 0, type: 0, indoors: 1, cam: 1, grind: 0, launch: 0, year: 2021, party: 0, cheer: 0, globe: 0, orgs: 0, alone: 0 };
+const S = { rain: 0, water: 940, lamp: 0, traffic: 0, miles: 0, type: 0, indoors: 1, cam: 1, grind: 0, launch: 0, year: 2021, party: 0, cheer: 0, globe: 0, orgs: 0 };
 
 /* ---------- people ----------
    Every limb is a thick round line, drawn twice: a slightly wider rim, then the body on top.
@@ -295,7 +295,7 @@ function draw(ms) {
       const y1 = 486 + 270 * p, y2 = 486 + 270 * q, x1 = 800 + l * 390 * p, x2 = 800 + l * 390 * q;
       g.beginPath(); g.moveTo(X(x2 - 3 * q), Y(y2)); g.lineTo(X(x2 + 3 * q), Y(y2)); g.lineTo(X(x1 + 5 * p), Y(y1)); g.lineTo(X(x1 - 5 * p), Y(y1)); g.fill();
     }
-    if (!S.alone) for (const c of cars) { // everyone leaving at once
+    for (const c of cars) { // everyone leaving at once
       const z = (c.z + S.miles * .12 + t * .006) % 1, p = 1 / (z * 14 + 1.7), y = 486 + 270 * p, r = 13 * p * K;
       const a = Math.min(1, z * 6, (1 - z) * 5) * S.traffic;
       for (const o of [-46, 46]) {
@@ -350,7 +350,7 @@ gsap.set('#light', { x: 800, y: 430, scale: 2.4, transformOrigin: '50% 50%' });
 gsap.set('#litwin', { opacity: 0 });
 gsap.set('.scrim', { opacity: .5 });
 
-const year = $('#year'), END = 45.35;
+const year = $('#year'), END = 43.3;
 const tl = gsap.timeline({ defaults: { ease: 'none' },
   scrollTrigger: { trigger: film, start: 'top top', end: 'bottom bottom', scrub: .7 },
   onUpdate() { type(S.type); term('grind', S.grind); term('launch', S.launch); everyone.forEach(p => p.render()); const y = String(Math.round(S.year)); if (year.textContent !== y) year.textContent = y; } });
@@ -509,20 +509,13 @@ tl.to('#sun', { opacity: 0, duration: .3 }, 36.5).to(S, { globe: 1, duration: .3
   .to(me, { x: 1800, duration: 1, ease: 'power1.in' }, 39.05);
 crew.filter((p, i) => !TEAM[i][2].hold).forEach((p, i) => tl.to(p, { raise: 146, duration: .15 }, 38.9 + (i % 5) * .05).to(p, { raise: 124, duration: .1, repeat: 7, yoyo: true }, 39.07 + (i % 5) * .04));
 tl.to(['#finale', '#crew'], { autoAlpha: 0, duration: .25 }, 39.95)
-  // third road trip: two lights in the dark again, but look at the car
-  .set('#lambo', { autoAlpha: 1, svgOrigin: '800 486' }, 40.2).set('#lamboBody', { opacity: 0 }, 0).fromTo('#lamboLit', { opacity: 0 }, { opacity: 1, duration: .06 }, 40.25)
-  .to('#lamboBody', { opacity: 1, duration: .3 }, 40.45)
-  .set('#city', { scale: 1 }, 40.15).set(S, { alone: 1 }, 40.15).to('#road', { autoAlpha: 1, duration: .3 }, 40.55).to(S, { traffic: 1, duration: .3 }, 40.55)
-  .to(S, { miles: 7.5, duration: 1.7, ease: 'power1.in' }, 40.55)
-  .to('#lambo', { x: 22, duration: .35, ease: 'sine.inOut' }, 40.85).to('#lambo', { x: -20, duration: .4, ease: 'sine.inOut' }, 41.2).to('#lambo', { x: 0, duration: .25, ease: 'sine.inOut' }, 41.6)
-  .to('#lambo', { scale: .03, duration: .4, ease: 'power2.in' }, 41.8).to(S, { traffic: 0, duration: .2 }, 42.1).to(['#road', '#lambo'], { autoAlpha: 0, duration: .15 }, 42.2)
   // the workshop: he raises an arm, one copies him, one goes for the high five
-  .fromTo('#shop', { autoAlpha: 0, svgOrigin: '800 600', scale: 1.1 }, { autoAlpha: 1, scale: 1, duration: .4, ease: 'power2.out' }, 42.25)
-  .fromTo('.on', { autoAlpha: 0 }, { autoAlpha: 1, duration: .05, stagger: .2 }, 42.6)
-  .to(maker, { raise: 148, duration: .18 }, 42.9).to('#botL .l', { rotation: 170, svgOrigin: '-52 560', duration: .2 }, 43.1).to('#botR .l', { rotation: 172, svgOrigin: '-52 560', duration: .2 }, 43.2)
-  .to(maker, { raise: 122, duration: .09, repeat: 5, yoyo: true }, 43.35).to('#botL .l', { rotation: 152, duration: .09, repeat: 5, yoyo: true }, 43.41).to('#botR .l', { rotation: 160, duration: .09, repeat: 5, yoyo: true }, 43.47)
+  .fromTo('#shop', { autoAlpha: 0, svgOrigin: '800 600', scale: 1.1 }, { autoAlpha: 1, scale: 1, duration: .4, ease: 'power2.out' }, 40.2)
+  .fromTo('.on', { autoAlpha: 0 }, { autoAlpha: 1, duration: .05, stagger: .2 }, 40.55)
+  .to(maker, { raise: 148, duration: .18 }, 40.85).to('#botL .l', { rotation: 170, svgOrigin: '-52 560', duration: .2 }, 41.05).to('#botR .l', { rotation: 172, svgOrigin: '-52 560', duration: .2 }, 41.15)
+  .to(maker, { raise: 122, duration: .09, repeat: 5, yoyo: true }, 41.3).to('#botL .l', { rotation: 152, duration: .09, repeat: 5, yoyo: true }, 41.36).to('#botR .l', { rotation: 160, duration: .09, repeat: 5, yoyo: true }, 41.42)
   // back to where it started
-  .to('#shop', { autoAlpha: 0, duration: .3 }, 43.85).set('#light', { y: 430, scale: 2.4 }, 43.75).to('#light', { opacity: 1, duration: .3 }, 43.9);
+  .to('#shop', { autoAlpha: 0, duration: .3 }, 41.8).set('#light', { y: 430, scale: 2.4 }, 41.7).to('#light', { opacity: 1, duration: .3 }, 41.85);
 flash(32.01, .55);
 
 document.querySelectorAll('.cap').forEach(c => {
@@ -574,10 +567,10 @@ addEventListener('keydown', e => {
 setPlaying(false); btn.hidden = false; btn.addEventListener('click', () => { touched = true; setPlaying(!playing); });
 $('.go a[href="#film"]').addEventListener('click', e => { e.preventDefault(); seek(0); setPlaying(true); });
 history.scrollRestoration = 'manual';
-setTimeout(() => { if (!touched && scrollY < 10) setPlaying(true); }, 1400);
+setTimeout(() => { if (!touched && scrollY < 10) setPlaying(true); }, 500);
 
 /* ---------- chapter jumps ---------- */
-const CH = [['New Orleans', 1.7], ['Katrina', 6.3], ['Baton Rouge', 10.5], ['GED', 12.8], ['College', 15.9], ['Career', 17.4], ['Vonahi', 21.1], ['Atlanta', 23.2], ['The team', 26.4], ['Kaseya', 32.85], ['Leading', 35.35], ['Retired', 38.95], ['Robots', 42.75]];
+const CH = [['New Orleans', 1.7], ['Katrina', 6.3], ['Baton Rouge', 10.5], ['GED', 12.8], ['College', 15.9], ['Career', 17.4], ['Vonahi', 21.1], ['Atlanta', 23.2], ['The team', 26.4], ['Kaseya', 32.85], ['Leading', 35.35], ['Retired', 38.95], ['Robots', 40.7]];
 const nav = $('.chapters');
 nav.innerHTML = CH.map(([n]) => `<button type="button"><span>${n}</span></button>`).join('');
 [...nav.children].forEach((el, i) => el.addEventListener('click', () => seek(CH[i][1])));
@@ -596,10 +589,10 @@ if (self !== top) {
   const note = $('.leaving'), card = $('.next');
   let timer = 0;
   const stop = () => { clearInterval(timer); timer = 0; note.hidden = true; };
-  new IntersectionObserver(([e]) => { // the closing card is up: 5 seconds, then the site
+  new IntersectionObserver(([e]) => { // the closing card is up: 2 seconds, then the site
     if (e.intersectionRatio < .6) return stop();
     if (timer) return;
-    let left = 5;
+    let left = 2;
     const say = () => { note.textContent = `Taking you to the site in ${left}\u2026`; };
     say(); note.hidden = false;
     timer = setInterval(() => { if (--left > 0) return say(); stop(); tell('done'); }, 1000);

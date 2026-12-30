@@ -24,7 +24,7 @@ h1,h2 { font-family:'Inter Tight',Inter,system-ui,sans-serif; font-weight:700; l
 .cap p { margin-top:.7rem; font-size:clamp(1.02rem,1.3vw,1.22rem); color:var(--muted); text-wrap:pretty; }
 
 /* animated */
-.anim #film { height:3760vh; }
+.anim #film { height:3590vh; }
 .anim .stage { position:sticky; top:0; height:100vh; height:100svh; }
 .anim .cap { position:absolute; left:clamp(20px,6vw,96px); bottom:clamp(40px,9vh,96px); width:min(30rem,calc(100% - 40px)); opacity:0; visibility:hidden; }
 .anim .title { width:min(42rem,calc(100% - 40px)); }
