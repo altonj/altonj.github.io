@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Story of Alton Johnson | From New Orleans to Founder</title>
+<meta name="description" content="An animated two-minute film: a kid hacking in New Orleans, Hurricane Katrina, a GED at 16, building Vonahi Security, and selling it to Kaseya.">
+<link rel="canonical" href="https://www.altonj.io/story/">
+<link rel="icon" href="/images/favicon.ico">
+<meta property="og:title" content="The Story of Alton Johnson | From New Orleans to Founder">
+<meta property="og:description" content="An animated two-minute film: a kid hacking in New Orleans, Hurricane Katrina, a GED at 16, building Vonahi Security, and selling it to Kaseya.">
+<meta property="og:image" content="https://www.altonj.io/story/share.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:url" content="https://www.altonj.io/story/">
+<meta property="og:type" content="article">
+<meta property="og:site_name" content="Alton Johnson">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="The Story of Alton Johnson | From New Orleans to Founder">
+<meta name="twitter:description" content="An animated two-minute film: a kid hacking in New Orleans, Hurricane Katrina, a GED at 16, building Vonahi Security, and selling it to Kaseya.">
+<meta name="twitter:image" content="https://www.altonj.io/story/share.jpg">
+<meta name="twitter:site" content="@altonjx">
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-Z8MFDJ1BH9"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-Z8MFDJ1BH9');
+</script>
+<meta name="theme-color" content="#060607">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@500;600;700&family=Inter:wght@400;500&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="story.css?v=20261230">
+</head>
+<body>
+<header class="bar">
+  <a class="wordmark" href="/">Alton Johnson<span>.</span></a>
+  <button class="play" type="button" hidden aria-label="Pause the film"><i aria-hidden="true"></i><span>Pause</span></button>
+  <a class="skip" href="/#story">Read it instead</a>
+</header>
+<div class="progress" aria-hidden="true"><i></i></div>
+
+<nav class="chapters" aria-label="Chapters"></nav>
+
+<main id="film">
+  <div class="stage">
+    <svg id="art" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <defs>
+        <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#08080b"/><stop offset=".3" stop-color="#160d12"/><stop offset=".44" stop-color="#4a1d23"/><stop offset=".55" stop-color="#74292e"/></linearGradient>
+        <linearGradient id="sunup" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#160c12"/><stop offset=".35" stop-color="#4a1a22"/><stop offset=".62" stop-color="#b84a3c"/><stop offset=".68" stop-color="#e08a5e"/></linearGradient>
+        <linearGradient id="dawn" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#070709"/><stop offset=".6" stop-color="#160d11"/><stop offset="1" stop-color="#4a171a"/></linearGradient>
+        <radialGradient id="glow"><stop offset="0" stop-color="#ff3131" stop-opacity=".62"/><stop offset=".35" stop-color="#ff3131" stop-opacity=".2"/><stop offset="1" stop-color="#ff3131" stop-opacity="0"/></radialGradient>
+        <radialGradient id="lamp"><stop offset="0" stop-color="#ffd9b8" stop-opacity=".5"/><stop offset=".3" stop-color="#d98a6a" stop-opacity=".14"/><stop offset="1" stop-color="#d98a6a" stop-opacity="0"/></radialGradient>
+        <radialGradient id="scr" cx=".5" cy=".45" r=".75"><stop offset="0" stop-color="#4a0f12"/><stop offset="1" stop-color="#1d0709"/></radialGradient>
+        <linearGradient id="rim" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ff4a42"/><stop offset=".6" stop-color="#ff3131" stop-opacity=".45"/><stop offset="1" stop-color="#ff3131" stop-opacity="0"/></linearGradient>
+        <linearGradient id="deskTop" x1="0" x2="1"><stop offset="0" stop-color="#1a0c0e"/><stop offset=".5" stop-color="#8a2426"/><stop offset="1" stop-color="#1a0c0e"/></linearGradient>
+        <linearGradient id="cone" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffd9b8" stop-opacity=".2"/><stop offset="1" stop-color="#ffd9b8" stop-opacity="0"/></linearGradient>
+
+        <!-- shotgun house: 240 wide, ground at y=0 -->
+        <g id="house">
+          <path d="M14-34h24v34h-24zM106-34h20v34h-20zM202-34h24v34h-24z" fill="#070708"/>
+          <path d="M10-250h220v216H10z" fill="#282026"/>
+          <path d="M10-232h220M10-214h220M10-196h220M10-178h220M10-160h220M10-142h220M10-124h220M10-106h220M10-88h220M10-70h220M10-52h220" stroke="#372c33" stroke-width="1.5"/>
+          <path d="M-8-250 120-346 248-250z" fill="#131014"/><path d="M-8-250 120-346 248-250" fill="none" stroke="#5a4247" stroke-width="3"/>
+          <path d="M100-276a20 20 0 0 1 40 0z" fill="#070708" stroke="#33282c" stroke-width="2"/>
+          <path d="M44-194h52v128H44z" fill="#09090b" stroke="#56444b" stroke-width="3"/>
+          <path d="M26-194h16v128H26zM98-194h16v128H98z" fill="#100d10" stroke="#2f262a" stroke-width="1.5"/>
+          <path d="M150-178h46v144h-46z" fill="#0b090b" stroke="#56444b" stroke-width="3"/><path d="M150-202h46v18h-46z" fill="#09090b" stroke="#56444b" stroke-width="2"/>
+          <path d="M160-168h26v50h-26zM160-108h26v58h-26z" fill="none" stroke="#2a2226" stroke-width="2"/>
+          <path d="M-14-236 2-258h236l16 22z" fill="#0c0a0d" stroke="#5a4247" stroke-width="2"/>
+          <path d="M2-34v-202h9v202zM229-34v-202h9v202z" fill="#43353b"/>
+          <path d="M11-232q26 2 28 30-12-16-28-12zM229-232q-26 2-28 30 12-16 28-12z" fill="#43353b"/>
+          <path d="M-8-38h256v8H-8z" fill="#4a393f"/>
+          <path d="M142-30h62v10h-62zM138-20h70v10h-70zM134-10h78v10h-78z" fill="#221b1f"/>
+          <path d="M11-72h120M20-72v34M36-72v34M52-72v34M68-72v34M84-72v34M100-72v34M116-72v34M131-76v38" stroke="#43363c" stroke-width="3"/>
+        </g>
+      </defs>
+
+      <!-- STREET -->
+      <g id="ext">
+        <path d="M-400-300h2400v1500H-400z" fill="url(#sky)"/>
+        <g id="stars" fill="#f2efe9"></g>
+        <!-- skyline: dome and downtown -->
+        <g transform="translate(0 -170)"><g fill="#12090d">
+          <path d="M-100 560V470h70v-60h50v70h40v-120h56v130h40v-80h40v200z"/>
+          <path d="M150 560v-52q8-14 24-16 40-52 126-52t126 52q16 2 24 16v52z"/>
+          <path d="M1060 560V430h44v-70h50v90h30v-130l22-26 22 26v140h40v-80h60v70h46v-110h52v130h50v-60h200v150z"/>
+          <path d="M470 560v-60h50v-30h40v50h60v-90h46v130z"/>
+        </g>
+        <path d="M150 508q150-14 300 0" stroke="#4a2930" stroke-width="2" fill="none"/></g>
+        <path d="M-400 380h2400v170H-400z" fill="#12090d"/>
+        <path d="M-400 545h2400v300H-400z" fill="#0b090b"/>
+        <use href="#house" x="130" y="690"/><use href="#house" x="430" y="690"/>
+        <use href="#house" x="1030" y="690"/><use href="#house" x="1330" y="690"/>
+        <use href="#house" x="-170" y="690"/><use href="#house" x="1630" y="690"/>
+        <use href="#house" x="730" y="690"/>
+        <g id="litwin"><path d="M775 497h50v126h-50z" fill="#ff3131"/><path d="M800 497v126M775 560h50" stroke="#5a1012" stroke-width="3"/><circle cx="800" cy="560" r="230" fill="url(#glow)"/></g>
+        <!-- live oak with moss -->
+        <g fill="#060506"><path d="M1246 720q24-110-6-190 26 36 40 84 8-70 58-110-26 70-30 116-6 60 14 100z"/>
+          <path d="M1070 500q-10-60 50-76 10-64 86-60 44-50 110-14 78-20 98 44 66 12 50 74-6 40-60 34-40 28-86 4-40 26-84 2-46 26-84 2-60 22-80-10z"/>
+          <path d="M1110 505q4 40-2 76-10-34-8-76zM1170 510q6 50 0 96-12-46-10-96zM1390 508q8 44 0 88-12-44-10-88zM1442 494q6 34 0 70-10-34-8-70zM1330 512q4 24 0 50-8-24-6-50z"/></g>
+        <!-- poles and wires -->
+        <path d="M-400 300Q100 366 500 300T1300 290 2000 300M-400 326Q100 390 500 326T1300 316 2000 326" stroke="#050506" stroke-width="3" fill="none"/>
+        <path d="M494 270h12v440h-12zM456 296h88v7h-88zM464 322h72v6h-72z" fill="#050506"/>
+        <!-- street lamp -->
+        <path d="M352 710V400q0-26 30-26h26" stroke="#050506" stroke-width="8" fill="none"/>
+        <g id="lampLit"><path d="M396 382h34l110 330H290z" fill="url(#cone)"/><circle cx="412" cy="382" r="110" fill="url(#lamp)"/><path d="M398 374h30v9h-30z" fill="#ffe6cf"/></g>
+        <path d="M-400 690h2400v26H-400z" fill="#1c161a"/><path d="M-400 716h2400v8H-400z" fill="#2b2126"/><path d="M-400 724h2400v500H-400z" fill="#0c0a0c"/>
+        <path id="spill" d="M770 724h60l110 176H660z" fill="#ff3131" opacity=".07"/>
+        <!-- parked car -->
+        <g fill="#050506"><path d="M1010 742q4-30 40-34l34-34q8-8 24-8h92q18 0 30 14l26 28q50 4 52 34v16h-298z"/><circle cx="1072" cy="758" r="22"/><circle cx="1246" cy="758" r="22"/></g>
+        <path d="M1088 704l24-26q4-4 12-4h28v30zM1162 674h36q10 0 16 7l20 23h-72z" fill="#1c1418"/>
+      </g>
+
+      <!-- BEDROOM -->
+      <g id="int">
+        <path d="M-400-300h2400v1500H-400z" fill="#0d090b"/>
+        <path d="M-400 748h2400v500H-400z" fill="#080607"/><path d="M-400 740h2400v10H-400z" fill="#1c1215"/>
+        <g stroke="#130d10" stroke-width="2"><path d="M100-100v840M260-100v840M420-100v840M580-100v840M1020-100v840M1180-100v840M1340-100v840M1500-100v840"/></g>
+        <!-- window -->
+        <g><path d="M180 170h250v320H180z" fill="#17131a"/>
+          <path d="M180 440v-60l40-34 40 34v-16l46-38 46 38v30l38-30 40 30v96H180z" fill="#0a080b"/>
+          <path id="winFlash" d="M180 170h250v320H180z" fill="#cfd8ea" opacity="0"/>
+          <path d="M180 170h250v320H180zM305 170v320M180 330h250" fill="none" stroke="#2c2025" stroke-width="10"/>
+          <path d="M160 490h290v16H160z" fill="#2c2025"/>
+          <path d="M150 150q50 150 6 350h-30V150zM460 150q-50 150-6 350h30V150z" fill="#1a1115"/><path d="M116 146h378" stroke="#33252a" stroke-width="7"/></g>
+        <!-- beads -->
+        <g fill="none" stroke-linecap="round" stroke-dasharray="0 9" stroke-width="7"><path d="M478 150q-6 130 14 190 18-60 8-190" stroke="#8b2a2f"/><path d="M484 150q0 96 18 150 14-50 6-150" stroke="#574046"/></g>
+        <!-- shelf, poster -->
+        <path d="M1130 330h300v12h-300z" fill="#2c1c20"/>
+        <path d="M1150 330v-76h20v76zM1174 330v-92h26v92zM1204 330v-70h16v70zM1224 330v-84h22v84zM1262 330l22-78 18 5-20 73zM1340 330v-50h64v50z" fill="#1d1317"/>
+        <path d="M1352 280v-14h40v14" fill="none" stroke="#1d1317" stroke-width="6"/>
+        <path d="M1150 400h170v220h-170z" fill="#140d10" stroke="#24181c" stroke-width="3"/><path d="M1180 560 1235 450l55 110z" fill="none" stroke="#3a1c20" stroke-width="5"/>
+        <!-- bed edge -->
+        <path d="M-400 640H330q30 0 30 34v90H-400z" fill="#120c0f"/><path d="M-400 640H330q30 0 30 34" fill="none" stroke="#241619" stroke-width="3"/><path d="M344 600h18v210h-18z" fill="#1b1115"/>
+        <circle id="roomGlow" cx="800" cy="430" r="640" fill="url(#glow)"/>
+        <!-- desk -->
+        <path d="M500 604h24v230h-24zM1096 604h24v230h-24z" fill="#0b0708"/><path d="M470 588h680v18H470z" fill="#170d0f"/><path id="deskLit" d="M470 586h680v4H470z" fill="url(#deskTop)"/>
+        <!-- tower -->
+        <path d="M1000 404h86v184h-86z" fill="#130c0e" stroke="#2b181b" stroke-width="2"/><path d="M1012 420h62v14h-62zM1012 442h62v14h-62z" fill="#080506" stroke="#2b181b"/><circle id="led" cx="1066" cy="488" r="4" fill="#ff3131"/>
+        <!-- CRT -->
+        <path d="M730 556h140l16 32H714z" fill="#0e0809"/>
+        <path d="M646 296q0-14 14-14h280q14 0 14 14v250q0 14-14 14H660q-14 0-14-14z" fill="#1a1012" stroke="#3b1f22" stroke-width="3"/>
+        <path d="M668 304h264v222H668z" fill="#060405"/>
+        <g id="screen"><path d="M668 312q0-8 8-8 124-7 248 0 8 0 8 8 5 104 0 206 0 8-8 8-124 6-248 0-8 0-8-8-5-102 0-206z" fill="url(#scr)"/>
+          <g id="code" font-family="JetBrains Mono, monospace" font-size="14.5" fill="#ff7a70" xml:space="preserve"><text x="684" y="336"></text><text x="684" y="358"></text><text x="684" y="380"></text><text x="684" y="402"></text><text x="684" y="424"></text></g>
+          </g>
+        <!-- the kid -->
+        <g id="kid">
+          <path d="M706 868l10-190h168l10 190h-16l-8-120H730l-8 120z" fill="#0a0607"/>
+          <path d="M646 604q-16-2-20 10l-4 12h70v-22zM954 604q16-2 20 10l4 12h-70v-22z" fill="#090506"/>
+          <path d="M770 560h60v46h-60z" fill="#0a0506"/>
+          <path d="M800 588c60 0 104 14 118 54l22 84q4 18-14 20-14 0-18-16l-18-52-2 110H712l-2-110-18 52q-4 16-18 16-18-2-14-20l22-84c14-40 58-54 118-54z" fill="#0c0708"/>
+          <path d="M660 726l22-84c14-40 58-54 118-54s104 14 118 54l22 84" fill="none" stroke="url(#rim)" stroke-width="3.5"/>
+          <ellipse cx="744" cy="532" rx="9" ry="15" fill="#120809" stroke="#c22a2a" stroke-width="2"/><ellipse cx="856" cy="532" rx="9" ry="15" fill="#120809" stroke="#c22a2a" stroke-width="2"/>
+          <path d="M748 520q0 60 52 62 52-2 52-62z" fill="#0c0607"/>
+          <path id="hair" fill="#070405" stroke="url(#rim)" stroke-width="3"/>
+          <path d="M714 700h172v14H714zM718 736h164v12H718zM712 668h14v200h-14zM874 668h14v200h-14z" fill="#1c1013"/>
+          <path d="M714 700h172" stroke="#4a1f22" stroke-width="2"/>
+        </g>
+        <path id="dark" d="M-400-300h2400v1500H-400z" fill="#040405" opacity="0"/>
+      </g>
+
+      <!-- ROAD (used twice: leaving New Orleans, arriving in Atlanta) -->
+      <g id="city"><g id="road">
+        <path d="M-400-300h2400v790H-400z" fill="url(#dawn)"/>
+        <path d="M-400 486h2400v760H-400z" fill="#080708"/>
+        <g id="cypress" fill="#0a0709"></g>
+        <path d="M786 486h28L1720 1000H-120z" fill="#121013"/>
+        <path d="M786 486-120 1000M814 486 1720 1000" stroke="#3a2226" stroke-width="4"/>
+      </g>
+      <g id="atl" class="scene"><g id="skyline"></g></g></g>
+      <g id="sign">
+        <path d="M560 470V170M1040 470V170" stroke="#1c171a" stroke-width="10"/><path d="M546 190h508" stroke="#1c171a" stroke-width="8"/>
+        <rect x="640" y="150" width="320" height="150" rx="12" fill="#141114" stroke="#e8e3da" stroke-width="4"/>
+        <g fill="#f2efe9" font-family="Inter Tight, sans-serif" font-weight="700" text-anchor="middle"><text x="800" y="204" font-size="34">10 West</text><text x="800" y="262" font-size="42">Baton Rouge</text></g>
+      </g>
+      <g id="sign2" class="scene">
+        <path d="M560 470V170M1040 470V170" stroke="#1c171a" stroke-width="10"/><path d="M546 190h508" stroke="#1c171a" stroke-width="8"/>
+        <rect x="640" y="150" width="320" height="150" rx="12" fill="#141114" stroke="#e8e3da" stroke-width="4"/>
+        <g fill="#f2efe9" font-family="Inter Tight, sans-serif" font-weight="700" text-anchor="middle"><text x="800" y="204" font-size="34">85 North</text><text x="800" y="262" font-size="46">Atlanta</text></g>
+      </g>
+
+      <!-- COLLEGE: walking in -->
+      <g id="campus" class="scene">
+        <path d="M-400-300h2400v1500H-400z" fill="url(#sky)"/>
+        <path d="M-400 520q120-90 260-40 90-80 220-20 80-60 190 0v240H-400zM1330 520q90-90 210-40 100-70 220 0 120-40 240 20v200h-670z" fill="#0b0709"/>
+        <path d="M250 300h1100v400H250z" fill="#21171b"/><path d="M230 284h1140v20H230z" fill="#35262b"/>
+        <path d="M250 340h1100M250 380h1100M250 420h1100M250 460h1100M250 500h1100M250 540h1100M250 580h1100M250 620h1100M250 660h1100" stroke="#291d22" stroke-width="2"/>
+        <g id="campusWin"></g>
+        <path d="M590 210h420v490H590z" fill="#2a1d21"/><path d="M574 196h452v18H574z" fill="#443136"/>
+        <text x="800" y="278" text-anchor="middle" font-family="Inter Tight, sans-serif" font-weight="700" font-size="29" fill="#f2efe9">Louisiana Technical College</text>
+        <path d="M640 310h320v70H640z" fill="#6b2a2a"/><path d="M720 310v70M800 310v70M880 310v70" stroke="#2a1d21" stroke-width="8"/>
+        <path d="M610 420h380v14H610z" fill="#443136"/>
+        <path d="M722 470h156v230H722z" fill="#ff5a45"/><path d="M800 470v230M722 510h156" stroke="#3a1c1e" stroke-width="7"/><path d="M722 470h156v230H722z" fill="none" stroke="#443136" stroke-width="9"/>
+        <circle cx="800" cy="590" r="330" fill="url(#glow)"/>
+        <path d="M-400 700h2400v600H-400z" fill="#0c090b"/><path d="M700 700h200l240 300H460z" fill="#241719"/><path d="M690 700h220v10H690z" fill="#4a3236"/>
+        <path d="M470 740V440M1130 740V440" stroke="#0a0708" stroke-width="8"/><circle cx="470" cy="432" r="90" fill="url(#lamp)"/><circle cx="1130" cy="432" r="90" fill="url(#lamp)"/><path d="M458 424h24v16h-24zM1118 424h24v16h-24z" fill="#ffe6cf"/>
+        <g id="pCollege"></g>
+      </g>
+      <!-- AFTER THE STORM: an empty classroom, and what he already knew -->
+      <g id="school" class="scene">
+        <path d="M-400-300h2400v1500H-400z" fill="#171114"/><path d="M-400 470h2400v170H-400z" fill="#120d0f"/><path d="M-400 470q200-8 400 0t400 0 400 0 400 0 400 0 400 0" fill="none" stroke="#3a2a2a" stroke-width="4"/>
+        <path d="M-400 640h2400v700H-400z" fill="#0b0809"/><path d="M-400 640h2400" stroke="#2b1f22" stroke-width="5"/>
+        <path d="M120 130h330v270H120zM1150 130h330v270h-330z" fill="#221a26"/><path d="M120 130h330v270H120zM285 130v270M120 265h330M1150 130h330v270h-330zM1315 130v270M1150 265h330" fill="none" stroke="#2f2328" stroke-width="10"/>
+        <path d="M150 370L420 160M150 400L300 280M1180 160l270 210" stroke="#3b2a2c" stroke-width="16"/>
+        <path d="M600 130h400v270H600z" fill="#10110f" stroke="#4a373a" stroke-width="9"/><path d="M590 404h420v9H590z" fill="#4a373a"/>
+        <g fill="none" stroke="#c9bdb5" stroke-width="3" opacity=".22"><path d="M625 160q40-12 90 4M625 184q60 10 110 0M880 160h90M890 184h70M630 366h80M900 372h70"/></g>
+        <circle id="knewGlow" cx="800" cy="262" r="300" fill="url(#glow)"/>
+        <g id="knew" fill="none" stroke="#ff5a50" stroke-width="5" stroke-linejoin="round"><path pathLength="1" d="M716 196h168v116H716z"/><path pathLength="1" d="M786 312v22M814 312v22"/><path pathLength="1" d="M752 336h96"/><path pathLength="1" d="M742 226l18 14-18 14"/></g><path id="knewCur" class="blink" d="M772 240h22v18h-22z" fill="#ff3131"/>
+        <g transform="translate(260 650) scale(0.7)"><path d="M-62-70H62V-60H-62zM-54-60l-8 60M54-60l8 60M-40-60l-4 34h88l-4-34" fill="#2a1e21" stroke="#3f2d31" stroke-width="5" stroke-linejoin="round"/></g><g transform="translate(440 650) scale(0.7)"><path d="M-62-70H62V-60H-62zM-54-60l-8 60M54-60l8 60M-40-60l-4 34h88l-4-34" fill="#2a1e21" stroke="#3f2d31" stroke-width="5" stroke-linejoin="round"/></g><g transform="translate(1160 650) scale(0.7)"><path d="M-62-70H62V-60H-62zM-54-60l-8 60M54-60l8 60M-40-60l-4 34h88l-4-34" fill="#2a1e21" stroke="#3f2d31" stroke-width="5" stroke-linejoin="round"/></g><g transform="translate(1340 650) scale(0.7)"><path d="M-62-70H62V-60H-62zM-54-60l-8 60M54-60l8 60M-40-60l-4 34h88l-4-34" fill="#2a1e21" stroke="#3f2d31" stroke-width="5" stroke-linejoin="round"/></g><g transform="translate(120 730) scale(1)"><path d="M-62-70H62V-60H-62zM-54-60l-8 60M54-60l8 60M-40-60l-4 34h88l-4-34" fill="#2a1e21" stroke="#3f2d31" stroke-width="5" stroke-linejoin="round"/></g><g transform="translate(380 730) scale(1)"><path d="M-62-70H62V-60H-62zM-54-60l-8 60M54-60l8 60M-40-60l-4 34h88l-4-34" fill="#2a1e21" stroke="#3f2d31" stroke-width="5" stroke-linejoin="round"/></g><g transform="translate(1220 730) scale(1)"><path d="M-62-70H62V-60H-62zM-54-60l-8 60M54-60l8 60M-40-60l-4 34h88l-4-34" fill="#2a1e21" stroke="#3f2d31" stroke-width="5" stroke-linejoin="round"/></g><g transform="translate(1480 730) scale(1)"><path d="M-62-70H62V-60H-62zM-54-60l-8 60M54-60l8 60M-40-60l-4 34h88l-4-34" fill="#2a1e21" stroke="#3f2d31" stroke-width="5" stroke-linejoin="round"/></g><g transform="translate(600 742) rotate(74) scale(.95)"><g transform="translate(0 0) scale(1)"><path d="M-62-70H62V-60H-62zM-54-60l-8 60M54-60l8 60M-40-60l-4 34h88l-4-34" fill="#2a1e21" stroke="#3f2d31" stroke-width="5" stroke-linejoin="round"/></g></g>
+        <ellipse cx="800" cy="800" rx="520" ry="34" fill="#3a171a" opacity=".5"/>
+      </g>
+      <g id="ged" class="scene">
+        <path d="M612 172h376v340H612z" fill="#2a1a1b"/><path d="M628 188h344v308H628z" fill="#d3c8b8"/><path d="M640 200h320v284H640z" fill="none" stroke="#8f7c6c" stroke-width="2"/>
+        <g fill="#2a1d1b" text-anchor="middle" font-family="Inter Tight, sans-serif"><text x="800" y="268" font-size="58" font-weight="700">GED</text><text x="800" y="318" font-size="27" font-weight="600">Alton Johnson</text></g>
+        <path d="M690 334h220M712 352h176M664 446h78M858 446h78" stroke="#8f7c6c" stroke-width="2"/>
+        <path d="M784 440l-12 46 18-8 10 14 10-14 18 8-12-46z" fill="#a81e1e"/><circle cx="800" cy="420" r="33" fill="#c92626"/><circle cx="800" cy="420" r="25" fill="none" stroke="#7d1212" stroke-width="2"/>
+      </g>
+      <g id="gate" class="scene"><path d="M640 200h320v520H640z" fill="#ff5a45"/><circle cx="800" cy="470" r="420" fill="url(#glow)"/><path d="M640 200h320v520H640z" fill="none" stroke="#ffb09a" stroke-width="5"/></g>
+      <g id="pTeen" class="scene"></g>
+
+      <!-- FIRST JOB: the server room -->
+      <g id="servers" class="scene">
+        <path d="M-600-500h2800v1900H-600z" fill="#0a0708"/><path d="M800 400 -900 1500h3400z" fill="#140d0f"/>
+        <g id="racks"></g><circle cx="800" cy="420" r="260" fill="url(#glow)"/>
+        <g id="pServers"></g>
+      </g>
+
+      <!-- REMOTE: an armchair and a laptop -->
+      <g id="home" class="scene">
+        <path d="M-400-300h2400v1500H-400z" fill="#120c0f"/><path d="M-400 740h2400v500H-400z" fill="#080607"/><path d="M-400 734h2400v8H-400z" fill="#24181c"/>
+        <path d="M150 130h300v330H150z" fill="#1c1622"/><path d="M150 130h300v330H150zM300 130v330M150 295h300" fill="none" stroke="#33252a" stroke-width="10"/><circle cx="385" cy="200" r="22" fill="#d8cfc6" opacity=".7"/>
+        <g font-family="Inter Tight, sans-serif" font-weight="700" font-size="24" text-anchor="middle" fill="#cbbfb6"><path d="M1130 180h130v88h-130zM1280 180h130v88h-130zM1130 288h130v88h-130zM1280 288h130v88h-130z" fill="#1c1417" stroke="#4a373c" stroke-width="3"/><text x="1195" y="232">CCNA</text><text x="1345" y="232">eCPPT</text><text x="1195" y="340">OSCP</text><text x="1345" y="340">OSCE</text></g>
+        <path d="M470 750V400" stroke="#2c1f23" stroke-width="7"/><path d="M430 400l18-56h44l18 56z" fill="#c98a68" opacity=".8"/><circle cx="470" cy="400" r="170" fill="url(#lamp)"/><path d="M440 746h60v8h-60z" fill="#2c1f23"/>
+        <g id="net"></g>
+        <circle cx="880" cy="560" r="300" fill="url(#glow)"/>
+        <path d="M610 470q0-26 28-26h20q26 0 28 26l14 180h140q20 0 20 20v50H610z" fill="#2a1a1e" stroke="#47303a" stroke-width="3"/><path d="M626 720h14v32h-14zM832 720h14v32h-14z" fill="#1b1114"/>
+        <g id="sitter"></g>
+      </g>
+
+      <!-- THE GRIND: identical scans, no one in frame -->
+      <g id="grind" class="scene"><path d="M-400-300h2400v1500H-400z" fill="#080607"/><g id="wins"></g>
+        <g id="lastWin"><path d="M620 330h360v200H620z" fill="#1d0709" stroke="#ff3131" stroke-width="3"/><path d="M620 330h360v26H620z" fill="#5a1417"/><g class="term" font-family="JetBrains Mono, monospace" font-size="17" fill="#ff8a80"><text x="640" y="388"/><text x="640" y="416"/><text x="640" y="444"/><text x="640" y="472"/><text x="640" y="500"/></g></g>
+      </g>
+
+      <!-- VONAHI: one office, filling up -->
+      <g id="office" class="scene">
+        <path d="M-400-300h2400v1500H-400z" fill="#151013"/>
+        <path id="warm" d="M-400-300h2400v1500H-400z" fill="#6b3a2c" opacity="0"/>
+        <clipPath id="pane"><path d="M60 90h470v400H60zM1070 90h470v400h-470z"/></clipPath>
+        <g id="firstRoom"><path d="M250 170h190v230H250z" fill="#1c1622"/><path id="day" d="M250 170h190v230H250z" fill="#e08a5e" opacity="0"/><path d="M250 170h190v230H250zM345 170v230M250 285h190" fill="none" stroke="#2f2328" stroke-width="9"/>
+          <path d="M1090 560h270v12h-270zM1110 572l-14 130M1340 572l14 130" fill="#3a2a2e" stroke="#3a2a2e" stroke-width="7"/><path d="M1180 556h84M1264 556l22-54" stroke="#8a7672" stroke-width="7" stroke-linecap="round"/><path d="M1310 532h24l-3 28h-18z" fill="#4a373c"/><path d="M1430 610h110v94h-110zM1446 526h84v84h-84z" fill="#2a1e20" stroke="#43313a" stroke-width="3"/></g>
+        <g id="windows">
+        <path d="M60 90h470v400H60zM1070 90h470v400h-470z" fill="#24141a"/>
+        <g clip-path="url(#pane)"><use href="#skyline" transform="translate(-80 100) scale(1.1 .8)"/></g>
+        <path d="M60 90h470v400H60zM1070 90h470v400h-470zM295 90v400M1305 90v400" fill="none" stroke="#2f2328" stroke-width="10"/>
+        </g>
+        <path d="M-400 610h2400v700H-400z" fill="#0b0809"/><path d="M-400 604h2400v8H-400z" fill="#33252a"/>
+        <path d="M604 124h392v262H604z" fill="#201a1d" stroke="#57454a" stroke-width="7"/>
+        <g id="plan" fill="none" stroke="#d8cbc3" stroke-width="4" stroke-linejoin="round"><path pathLength="1" d="M636 164h86v52h-86z"/><path pathLength="1" d="M724 190h34"/><path pathLength="1" d="M760 164h86v52h-86z"/><path pathLength="1" d="M848 190h32"/><path pathLength="1" d="M882 164h86v52h-86z"/><path pathLength="1" d="M925 218v68h-78"/><path pathLength="1" d="M760 256h86v62h-86z"/><path pathLength="1" stroke="#ff3131" d="M784 288l14 14 28-32"/></g>
+        <g id="launch"><path d="M608 128h384v254H608z" fill="url(#scr)"/><circle cx="800" cy="255" r="330" fill="url(#glow)"/><text x="800" y="208" text-anchor="middle" font-family="Inter Tight, sans-serif" font-weight="700" font-size="54" fill="#fff4ef">vPenTest</text>
+          <g class="term" font-family="JetBrains Mono, monospace" font-size="19" fill="#ff8a80"><text x="672" y="254"/><text x="672" y="284"/><text x="672" y="314"/><text x="672" y="344"/><text x="672" y="374"/></g></g>
+        <g id="lamps"></g>
+      </g>
+
+      <!-- SUNRISE -->
+      <g id="finale" class="scene">
+        <path id="morning" d="M-400-300h2400v1500H-400z" fill="url(#sunup)"/>
+        <g id="rays"></g>
+        <g id="sun"><circle cx="800" cy="330" r="620" fill="url(#glow)"/><circle cx="800" cy="330" r="165" fill="#ff3b33"/></g>
+        <use href="#skyline" transform="translate(-280 -40) scale(1.35)"/>
+        <path d="M-400 610h2400v700H-400z" fill="#0b0708"/><path d="M-400 606h2400v5H-400z" fill="#7a2f2c"/>
+      </g>
+
+      <!-- you and the team: stays on stage from the office through the sunrise -->
+      <g id="crew" class="scene"></g>
+
+      <!-- THE WORKSHOP -->
+      <g id="shop" class="scene">
+        <path d="M-400-300h2400v1500H-400z" fill="#181114"/><path d="M-400 700h2400v600H-400z" fill="#0b0809"/><path d="M-400 700h2400" stroke="#33252a" stroke-width="5"/>
+        <path d="M560 120h480v210H560z" fill="#231a1d" stroke="#3f2d31" stroke-width="5"/>
+        <g fill="none" stroke="#7a6266" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"><path d="M610 160v96M596 160h28M670 160v60M670 220v44M730 156a16 16 0 1 0 20 0M740 180v84M806 160v100M790 160h32v18h-32zM870 160l-14 100M870 160l14 100M940 160v50M926 210h28v52h-28zM1000 160v100"/></g>
+        <path d="M40 470h380v22H40zM60 492h18v210H60zM384 492h18v210h-18zM1180 470h380v22h-380zM1200 492h18v210h-18zM1524 492h18v210h-18z" fill="#33252a"/>
+        <path d="M90 470v-60h90v60zM210 470l26-70 26 70zM300 470v-34h80v34zM1230 470v-90h100v90zM1360 470v-40h60v40zM1450 470l20-86 20 86z" fill="#2a1e22" stroke="#4a373c" stroke-width="3"/><path d="M1244 392h72v52h-72z" fill="#6b1a1c"/>
+        <path d="M800-300V56" stroke="#33262a" stroke-width="5"/><path d="M756 84q6-30 44-30t44 30z" fill="#3d2c31"/><path d="M764 86h72l220 620H544z" fill="url(#cone)"/><circle cx="800" cy="600" r="560" fill="url(#glow)" opacity=".6"/>
+        <g id="botL" transform="translate(640 0)">
+          <ellipse cx="0" cy="772" rx="70" ry="10" fill="#050304"/><path d="M-46 706h92l12 44q2 16-14 16H-44q-16 0-14-16z" fill="#3a2f34" stroke="#80686c" stroke-width="3"/><circle cx="-34" cy="758" r="14" fill="#0c0809" stroke="#80686c" stroke-width="4"/><circle cx="34" cy="758" r="14" fill="#0c0809" stroke="#80686c" stroke-width="4"/>
+          <path d="M-12 640h24v70h-24z" fill="#241b1f" stroke="#80686c" stroke-width="3"/>
+          <g class="arm l"><path d="M-52 560L-74 610-62 656" fill="none" stroke="#80686c" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/><path d="M-52 560L-74 610-62 656" fill="none" stroke="#3a2f34" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="M-72 658q-6 20 4 26M-54 656q8 16 2 28" fill="none" stroke="#80686c" stroke-width="6" stroke-linecap="round"/></g>
+          <g class="arm r"><path d="M52 560L74 610 62 656" fill="none" stroke="#80686c" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/><path d="M52 560L74 610 62 656" fill="none" stroke="#3a2f34" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="M72 658q6 20-4 26M54 656q-8 16-2 28" fill="none" stroke="#80686c" stroke-width="6" stroke-linecap="round"/><path d="M66 480V740" stroke="#a8805f" stroke-width="7" stroke-linecap="round"/><path d="M50 738h32l10 34H40z" fill="#c99a62"/></g>
+          <path d="M-50 548q0-16 16-16h68q16 0 16 16l-8 82q-2 14-16 14h-52q-14 0-16-14z" fill="#4a3d43" stroke="#9a7f82" stroke-width="3"/><path d="M-24 560h48v34h-48z" fill="#1a1013"/>
+          <path d="M-8 508h16v26H-8z" fill="#241b1f"/><path d="M-46 448q0-18 18-18h56q18 0 18 18v46q0 18-18 18h-56q-18 0-18-18z" fill="#4a3d43" stroke="#9a7f82" stroke-width="3"/><path d="M-34 456q0-10 10-10h48q10 0 10 10v22q0 10-10 10h-48q-10 0-10-10z" fill="#0c0809"/><path d="M0 430v-20" stroke="#9a7f82" stroke-width="4"/>
+          <g class="on"><circle cx="0" cy="470" r="70" fill="url(#glow)"/><circle cx="-15" cy="467" r="7" fill="#ff3131"/><circle cx="15" cy="467" r="7" fill="#ff3131"/><circle cx="0" cy="406" r="6" fill="#ff3131"/><path d="M-16 577h8l5-9 7 18 5-9h8" fill="none" stroke="#ff5a50" stroke-width="3"/></g></g><g id="botR" transform="translate(960 0)">
+          <ellipse cx="0" cy="772" rx="70" ry="10" fill="#050304"/><path d="M-46 706h92l12 44q2 16-14 16H-44q-16 0-14-16z" fill="#3a2f34" stroke="#80686c" stroke-width="3"/><circle cx="-34" cy="758" r="14" fill="#0c0809" stroke="#80686c" stroke-width="4"/><circle cx="34" cy="758" r="14" fill="#0c0809" stroke="#80686c" stroke-width="4"/>
+          <path d="M-12 640h24v70h-24z" fill="#241b1f" stroke="#80686c" stroke-width="3"/>
+          <g class="arm l"><path d="M-52 560L-74 610-62 656" fill="none" stroke="#80686c" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/><path d="M-52 560L-74 610-62 656" fill="none" stroke="#3a2f34" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="M-72 658q-6 20 4 26M-54 656q8 16 2 28" fill="none" stroke="#80686c" stroke-width="6" stroke-linecap="round"/></g>
+          <g class="arm r"><path d="M52 560L74 610 62 656" fill="none" stroke="#80686c" stroke-width="17" stroke-linecap="round" stroke-linejoin="round"/><path d="M52 560L74 610 62 656" fill="none" stroke="#3a2f34" stroke-width="11" stroke-linecap="round" stroke-linejoin="round"/><path d="M72 658q6 20-4 26M54 656q-8 16-2 28" fill="none" stroke="#80686c" stroke-width="6" stroke-linecap="round"/></g>
+          <path d="M-50 548q0-16 16-16h68q16 0 16 16l-8 82q-2 14-16 14h-52q-14 0-16-14z" fill="#4a3d43" stroke="#9a7f82" stroke-width="3"/><path d="M-24 560h48v34h-48z" fill="#1a1013"/>
+          <path d="M-8 508h16v26H-8z" fill="#241b1f"/><path d="M-46 448q0-18 18-18h56q18 0 18 18v46q0 18-18 18h-56q-18 0-18-18z" fill="#4a3d43" stroke="#9a7f82" stroke-width="3"/><path d="M-34 456q0-10 10-10h48q10 0 10 10v22q0 10-10 10h-48q-10 0-10-10z" fill="#0c0809"/><path d="M0 430v-20" stroke="#9a7f82" stroke-width="4"/>
+          <g class="on"><circle cx="0" cy="470" r="70" fill="url(#glow)"/><circle cx="-15" cy="467" r="7" fill="#ff3131"/><circle cx="15" cy="467" r="7" fill="#ff3131"/><circle cx="0" cy="406" r="6" fill="#ff3131"/><path d="M-16 577h8l5-9 7 18 5-9h8" fill="none" stroke="#ff5a50" stroke-width="3"/></g></g>
+        <g id="pShop"></g>
+      </g>
+    </svg>
+
+    <canvas id="fx" aria-hidden="true"></canvas>
+
+    <svg id="front" viewBox="0 0 1600 900" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+      <g id="ride"><g id="car">
+        <path d="M722 700v-62q0-14 12-18l16-60q4-12 18-12h64q14 0 18 12l16 60q12 4 12 18v62z" fill="#060506" stroke="#2a1a1d" stroke-width="2"/>
+        <path d="M758 612l12-46q2-6 8-6h44q6 0 8 6l12 46z" fill="#1b1215"/><path d="M782 612v-30q0-4 4-4h28q4 0 4 4v30z" fill="#060506"/>
+        <path d="M764 548v-26h34v26zM802 548v-38h36v38z" fill="#0b080a" stroke="#2a1a1d" stroke-width="2"/><path d="M760 532h82" stroke="#3b2428" stroke-width="2"/>
+        <path d="M730 700h26v18h-26zM844 700h26v18h-26z" fill="#030303"/><path d="M782 660h36v16h-36z" fill="#1d1719"/>
+      </g>
+      <g id="tailL"><circle cx="800" cy="646" r="70" fill="url(#glow)"/><path d="M788 638h24v16h-24z" fill="#ff3131"/></g>
+      <g id="tailR"><circle cx="800" cy="646" r="70" fill="url(#glow)"/><path d="M788 638h24v16h-24z" fill="#ff3131"/></g>
+      </g>
+      <!-- third road trip -->
+      <g id="lambo" class="scene">
+        <g id="lamboBody"><ellipse cx="800" cy="746" rx="198" ry="13" fill="#030303"/>
+          <path d="M618 672h70v70h-56q-14 0-14-14zM912 672h70v56q0 14-14 14h-56z" fill="#070506" stroke="#2a2022" stroke-width="2"/>
+          <path d="M608 690l4-40q4-20 30-28l52-14 44-44q10-10 26-10h72q16 0 26 10l44 44 52 14q26 8 30 28l4 40-18 22H626z" fill="#b3201d" stroke="#ff6a58" stroke-width="2.5" stroke-linejoin="round"/>
+          <path d="M770 554l8-16h44l8 16z" fill="#8a1716" stroke="#ff6a58" stroke-width="2"/><path d="M780 552l4-9h32l4 9z" fill="#070405"/>
+          <path d="M752 566h96l40 46H712z" fill="#14090b"/><path d="M746 576h42M812 576h42M738 586h50M812 586h50M729 596h59M812 596h59M720 606h68M812 606h68" stroke="#7a2322" stroke-width="4"/>
+          <path d="M640 628l70-14h180l70 14 4 10H636z" fill="#8a1716"/>
+          <path d="M640 640h320l-6 30H646z" fill="#10080a"/><path d="M654 676h292l-26 54H680z" fill="#0c0708" stroke="#3a1c1e" stroke-width="2"/><path d="M712 690l-10 36M744 690l-6 36M776 706l-2 20M824 706l2 20M856 690l6 36M888 690l10 36" stroke="#4a2326" stroke-width="5"/>
+          <circle cx="782" cy="676" r="13" fill="#ff9a5c" stroke="#7a6266" stroke-width="5"/><circle cx="818" cy="676" r="13" fill="#ff9a5c" stroke="#7a6266" stroke-width="5"/>
+          <path d="M796 542h8l5 72h-18z" fill="#d1302a" stroke="#ff6a58" stroke-width="1.5"/>
+          <path d="M700 566l10 50M900 566l-10 50" stroke="#1a0d0f" stroke-width="9"/><path d="M700 566l10 50M900 566l-10 50" stroke="#5a2a2c" stroke-width="2"/>
+          <path d="M622 552q178-16 356 0l2 14q-180-13-360 0z" fill="#1c0e10" stroke="#ff6a58" stroke-width="2.5" stroke-linejoin="round"/><path d="M614 542h10v38h-10zM976 542h10v38h-10z" fill="#b3201d" stroke="#ff6a58" stroke-width="2"/></g>
+        <g id="lamboLit"><circle cx="674" cy="658" r="84" fill="url(#glow)"/><circle cx="926" cy="658" r="84" fill="url(#glow)"/><path d="M644 659h38l26-11M682 659l26 11M956 659h-38l-26-11M918 659l-26 11" fill="none" stroke="#ff3b33" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/></g>
+      </g>
+      <g id="light"><circle r="60" fill="url(#glow)"/><path class="blink" d="M-7-12H7V12H-7z" fill="#ff3131"/></g>
+    </svg>
+    <div class="flash" aria-hidden="true"></div>
+    <div class="scrim" aria-hidden="true"></div>
+
+    <div class="words">
+      <section class="cap title" data-at="0" data-out=".55"><h1>It started with a blinking cursor.</h1><p>The story of Alton Johnson. Sit back, or scroll at your own pace.</p></section>
+      <section class="cap" data-at="1.25" data-out="2.35"><h2>New Orleans, 2002</h2><p>I was raised by a single mother who taught me resilience early.</p></section>
+      <section class="cap" data-at="3.25" data-out="4.35"><h2>I was 11.</h2><p>While other kids were outside, I was teaching myself Visual Basic and learning how to hack.</p></section>
+      <section class="cap" data-at="4.5" data-out="5.3"><h2>Computers became how I figured out life.</h2></section>
+      <section class="cap" data-at="6" data-out="6.75"><h2>August 2005</h2><p>Then the power went out.</p></section>
+      <section class="cap" data-at="7.6" data-out="8.8"><h2>Hurricane Katrina scattered everything.</h2></section>
+      <section class="cap" data-at="10.1" data-out="11.1"><h2>We relocated to Baton Rouge.</h2><p>The chaos could easily have derailed me.</p></section>
+      <section class="cap" data-at="12.5" data-out="13.7"><h2>Katrina was a terrible moment.</h2><p>But I always knew what I wanted to do.</p></section>
+      <section class="cap" data-at="13.95" data-out="14.95"><h2>So I got my GED at 16.</h2><p>I didn’t need more time to figure it out.</p></section>
+      <section class="cap" data-at="15.7" data-out="16.6"><h2>Louisiana Technical College</h2><p>It all led here: turning an obsession into a career.</p></section>
+      <section class="cap" data-at="17" data-out="17.9"><h2>TraceSecurity, 2011</h2><p>My first cybersecurity job, in Baton Rouge.</p></section>
+      <section class="cap" data-at="18.3" data-out="19.15"><h2>Accuvant LABS, 2013</h2><p>Working remotely, breaking into networks for a living.</p></section>
+      <section class="cap" data-at="19.35" data-out="20.15"><h2>DirectDefense, 2015</h2><p>The same manual work, over and over again. I knew there was a better way.</p></section>
+      <section class="cap" data-at="20.5" data-out="21.8"><h2>Vonahi Security, 2018</h2><p>I set out to automate the part everyone said couldn’t be automated.</p></section>
+      <section class="cap" data-at="22.75" data-out="23.75"><h2>Atlanta, 2019</h2><p>A year into building Vonahi, I moved to a new city.</p></section>
+      <section class="cap" data-at="25.75" data-out="26.95"><h2>Then someone joined me.</h2><p>Then someone else did.</p></section>
+      <section class="cap" data-at="27.25" data-out="28.25"><h2>vPenTest, 2020</h2><p>The industry said it was impossible. We did it anyway.</p></section>
+      <section class="cap" data-at="28.5" data-out="30.95"><h2 id="year">2021 to 2023</h2><p>One by one, we grew to a team of 26.</p></section>
+      <section class="cap" data-at="31.25" data-out="31.95"><h2>Five years after I started.</h2></section>
+      <section class="cap big" data-at="32.1" data-out="34.45" data-sec="8"><h2>Acquired by Kaseya</h2><p>In 2023, one of the largest IT management platforms for MSPs in the world bought what we built.</p></section>
+      <section class="cap" data-at="34.95" data-out="36.35"><h2>2023 to 2026</h2><p>I stayed, and put everything into lifting my team up.</p></section>
+      <section class="cap" data-at="36.85" data-out="38.25"><h2>Tens of thousands of organizations</h2><p>Together, we kept building out the product for them.</p></section>
+      <section class="cap" data-at="38.7" data-out="39.9"><h2>Then I retired.</h2><p>June 2026, three years after the acquisition.</p></section>
+      <section class="cap" data-at="40.7" data-out="41.9"><h2>Bought a<br>Huracán STO.</h2><p>My Lamborghini. This drive was just for fun.</p></section>
+      <section class="cap" data-at="42.5" data-out="43.75"><h2>Now I build robots.</h2><p>Still automating everything I can.</p></section>
+      <section class="cap title" data-at="44.1" data-out="99" data-sec="5"><h2>A kid from New Orleans with a laptop and a lot of grit.</h2></section>
+    </div>
+  </div>
+</main>
+
+<footer class="next">
+  <h2>Still building.</h2>
+  <p>These days it’s robots at home, and advising early-stage AI startups from Atlanta.</p>
+  <p class="go"><a class="again" href="/#now">See what I’m doing now</a><a href="#film">Watch again</a></p>
+</footer>
+
+<script src="gsap.min.js"></script>
+<script src="ScrollTrigger.min.js"></script>
+<script src="story.js?v=20261230"></script>
+</body>
+</html>
